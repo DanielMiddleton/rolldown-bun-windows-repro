@@ -30,6 +30,9 @@ jobs:
       - name: Install rolldown ${{ matrix.rolldown }}
         run: bun add rolldown@${{ matrix.rolldown }}
 
+      - name: envinfo
+        run: npx -y envinfo --system --npmPackages rolldown --binaries --browsers
+
       - name: Run repro.mjs five times
         run: |
           failed=0
