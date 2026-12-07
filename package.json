@@ -1,0 +1,8 @@
+{
+  "name": "rolldown-bun-windows-repro",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "rolldown": "1.3.4"
+  }
+}
